@@ -1,0 +1,15 @@
+The project relies on the following libraries:
+
+NumPy – numerical computations and array operations
+
+OpenCV – fingerprint image preprocessing and enhancement
+
+scikit-image – image filtering and feature-related utilities
+
+scikit-learn – KNN classifier, distance metrics, evaluation tools
+
+TensorFlow / Keras – CNN-based feature extraction and embedding generation
+
+Matplotlib – visualization and performance analysis
+
+Pandas – data handling and experiment logging
